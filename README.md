@@ -32,7 +32,7 @@ If you visit any other site, the extension does nothing.
 
 ### From source
 
-Use Bun 1.4.5+ (pinned in `.bun-version`) and Node.js 22.22.2+, 24.15.0+, or 26+.
+Use Bun 1.5.0+ (pinned in `.bun-version`) and Node.js 22.22.2+, 24.15.0+, or 26+.
 
 ```sh
 git clone https://github.com/sohhamm/temporary-chat-enforcer.git
@@ -68,8 +68,7 @@ bun run build         # Production Chrome MV3 build
 bun run build:firefox # Production Firefox MV2 build
 ```
 
-> Note: `bun lint` currently requires Bun canary (`1.4.5-canary.20261121.1` or newer, which CI
-> pins). `bun fmt`, `bun check`, and `bun test` run on stable Bun 1.4.5.
+> Note: `bun fmt`, `bun lint`, `bun check`, and `bun test` all run on Bun 1.5.0+.
 
 ## Permissions & privacy
 
